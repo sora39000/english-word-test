@@ -1,0 +1,3406 @@
+{
+  "version": 1,
+  "range": "701–750",
+  "words": [
+    {
+      "id": 701,
+      "word": "on-site",
+      "pos": "形容詞・副詞",
+      "meaning": "現地の・現場の／現地で・現場で",
+      "variants": [
+        {
+          "id": "701-1",
+          "sentence": "The factory has an _____ clinic, so workers can see a nurse without leaving the premises.",
+          "translation": "工場には現場の診療所があり、作業員は敷地を出ず看護師に会える。",
+          "clue": "without leaving the premises と同じ敷地内",
+          "options": [
+            701,
+            718,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "701-2",
+          "sentence": "All repairs will be carried out _____; the equipment does not need to be sent away.",
+          "translation": "修理はすべて現場で行うので機器を送り出す必要はない。",
+          "clue": "does not need to be sent away と現地作業",
+          "options": [
+            701,
+            718,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "701-3",
+          "sentence": "The hotel offers _____ parking directly behind the reception building.",
+          "translation": "ホテルは受付棟のすぐ裏に敷地内駐車場を備える。",
+          "clue": "directly behind the reception building と同一敷地",
+          "options": [
+            701,
+            718,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "701-4",
+          "sentence": "An _____ manager lives at the apartment complex and can respond to emergencies immediately.",
+          "translation": "現地管理者が集合住宅に住み緊急時にすぐ対応できる。",
+          "clue": "lives at the apartment complex と現場に常駐",
+          "options": [
+            701,
+            718,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "701-5",
+          "sentence": "Visitors can watch the bread being made _____ in the bakery's own kitchen.",
+          "translation": "来訪者はパン屋の厨房でその場でパンが作られる様子を見られる。",
+          "clue": "bakery's own kitchen で製造",
+          "options": [
+            701,
+            718,
+            720,
+            741
+          ]
+        }
+      ]
+    },
+    {
+      "id": 702,
+      "word": "inconvenience",
+      "pos": "名詞",
+      "meaning": "不便",
+      "variants": [
+        {
+          "id": "702-1",
+          "sentence": "We apologize for the _____ caused by the elevator closure; please use the stairs today.",
+          "translation": "エレベーター閉鎖によるご不便をおわびします。本日は階段をご利用ください。",
+          "clue": "階段を使う必要がある不便",
+          "options": [
+            702,
+            706,
+            745,
+            719
+          ]
+        },
+        {
+          "id": "702-2",
+          "sentence": "Having to travel to another branch was an _____ for customers who lived nearby.",
+          "translation": "近くの顧客にとって別の支店へ行く必要があるのは不便だった。",
+          "clue": "別の支店まで移動する手間",
+          "options": [
+            702,
+            706,
+            745,
+            719
+          ]
+        },
+        {
+          "id": "702-3",
+          "sentence": "The new online form saves you the _____ of waiting in a long line.",
+          "translation": "新しいオンライン用紙で長い列に並ぶ不便を避けられる。",
+          "clue": "waiting in a long line という手間",
+          "options": [
+            702,
+            706,
+            745,
+            719
+          ]
+        },
+        {
+          "id": "702-4",
+          "sentence": "To minimize _____ to residents, noisy work will take place only during the day.",
+          "translation": "住民への迷惑を最小限にするため騒音作業は昼だけ行う。",
+          "clue": "noisy work が住民に与える迷惑",
+          "options": [
+            702,
+            706,
+            745,
+            719
+          ]
+        },
+        {
+          "id": "702-5",
+          "sentence": "A replacement bus was provided to reduce the _____ of the canceled train.",
+          "translation": "列車運休の不便を軽減するため代行バスが用意された。",
+          "clue": "運休で移動しにくくなる不便",
+          "options": [
+            702,
+            706,
+            745,
+            719
+          ]
+        }
+      ]
+    },
+    {
+      "id": 703,
+      "word": "mentor",
+      "pos": "名詞",
+      "meaning": "相談相手、助言者",
+      "variants": [
+        {
+          "id": "703-1",
+          "sentence": "Each new employee is paired with a _____ who gives advice and helps them settle in.",
+          "translation": "新人は助言し職場に慣れるのを助ける相談相手と組になる。",
+          "clue": "gives advice and helps them settle in という役割",
+          "options": [
+            703,
+            712,
+            749,
+            710
+          ]
+        },
+        {
+          "id": "703-2",
+          "sentence": "Her _____ encouraged her to apply for the leadership program and reviewed her application.",
+          "translation": "彼女の助言者は研修への応募を勧め申請書を確認した。",
+          "clue": "応募を勧め書類を見てくれる助言者",
+          "options": [
+            703,
+            712,
+            749,
+            710
+          ]
+        },
+        {
+          "id": "703-3",
+          "sentence": "As a student, he sought a _____ with experience in the career he hoped to enter.",
+          "translation": "学生時代、彼は志望分野で経験のある相談相手を求めた。",
+          "clue": "experience in the career と進路への助言",
+          "options": [
+            703,
+            712,
+            749,
+            710
+          ]
+        },
+        {
+          "id": "703-4",
+          "sentence": "The apprenticeship includes weekly meetings with an experienced _____.",
+          "translation": "見習い制度には経験豊富な指導者との毎週の面談がある。",
+          "clue": "apprenticeship で継続的に指導する人",
+          "options": [
+            703,
+            712,
+            749,
+            710
+          ]
+        },
+        {
+          "id": "703-5",
+          "sentence": "She credits her professional growth to a patient _____ who guided her for years.",
+          "translation": "彼女は何年も指導した辛抱強い助言者のおかげで成長できたと考えている。",
+          "clue": "guided her for years と長期的な指導",
+          "options": [
+            703,
+            712,
+            749,
+            710
+          ]
+        }
+      ]
+    },
+    {
+      "id": 704,
+      "word": "directory",
+      "pos": "名詞",
+      "meaning": "（建物の）案内板、名簿",
+      "variants": [
+        {
+          "id": "704-1",
+          "sentence": "Check the lobby _____ to find which floor the accounting office is on.",
+          "translation": "経理事務所の階を知るにはロビーの案内板を確認してください。",
+          "clue": "which floor と建物内の案内",
+          "options": [
+            704,
+            716,
+            710,
+            729
+          ]
+        },
+        {
+          "id": "704-2",
+          "sentence": "The staff _____ lists everyone's name, department, and telephone extension.",
+          "translation": "職員名簿には全員の氏名、部署、内線番号が載っている。",
+          "clue": "name, department, telephone extension の一覧",
+          "options": [
+            704,
+            716,
+            710,
+            729
+          ]
+        },
+        {
+          "id": "704-3",
+          "sentence": "Our online _____ lets you search for local businesses by name or category.",
+          "translation": "オンライン名簿では地元企業を名称や分野で検索できる。",
+          "clue": "businesses を検索する一覧",
+          "options": [
+            704,
+            716,
+            710,
+            729
+          ]
+        },
+        {
+          "id": "704-4",
+          "sentence": "Please update your contact details in the company _____ after changing offices.",
+          "translation": "事務所を移ったら会社名簿の連絡先を更新してください。",
+          "clue": "contact details を掲載する名簿",
+          "options": [
+            704,
+            716,
+            710,
+            729
+          ]
+        },
+        {
+          "id": "704-5",
+          "sentence": "The shopping center's _____ shows the location of every store and restaurant.",
+          "translation": "商業施設の案内板は全店舗と飲食店の場所を示している。",
+          "clue": "location of every store と館内案内",
+          "options": [
+            704,
+            716,
+            710,
+            729
+          ]
+        }
+      ]
+    },
+    {
+      "id": 705,
+      "word": "bin",
+      "pos": "名詞",
+      "meaning": "（貯蔵用の大型の）容器、ごみ箱",
+      "variants": [
+        {
+          "id": "705-1",
+          "sentence": "Put empty cans in the recycling _____ beside the door.",
+          "translation": "空き缶はドア脇のリサイクル容器に入れてください。",
+          "clue": "empty cans を入れる容器",
+          "options": [
+            705,
+            703,
+            723,
+            733
+          ]
+        },
+        {
+          "id": "705-2",
+          "sentence": "The warehouse stores loose grain in a large metal _____.",
+          "translation": "倉庫ではばらの穀物を大きな金属容器に保管する。",
+          "clue": "loose grain を貯蔵する容器",
+          "options": [
+            705,
+            703,
+            723,
+            733
+          ]
+        },
+        {
+          "id": "705-3",
+          "sentence": "Please empty the waste _____ before it overflows.",
+          "translation": "あふれる前にごみ箱を空にしてください。",
+          "clue": "waste と empty するごみ箱",
+          "options": [
+            705,
+            703,
+            723,
+            733
+          ]
+        },
+        {
+          "id": "705-4",
+          "sentence": "A separate _____ is provided for food scraps in the kitchen.",
+          "translation": "厨房には食べ残し用の別の容器が用意されている。",
+          "clue": "food scraps を分けて入れる容器",
+          "options": [
+            705,
+            703,
+            723,
+            733
+          ]
+        },
+        {
+          "id": "705-5",
+          "sentence": "The plastic _____ under the workbench holds spare bolts and screws.",
+          "translation": "作業台下のプラスチック容器には予備のボルトとねじが入っている。",
+          "clue": "holds spare bolts and screws と物を入れる容器",
+          "options": [
+            705,
+            703,
+            723,
+            733
+          ]
+        }
+      ]
+    },
+    {
+      "id": 706,
+      "word": "expertise",
+      "pos": "名詞",
+      "meaning": "専門知識、専門技術",
+      "variants": [
+        {
+          "id": "706-1",
+          "sentence": "We hired a consultant with _____ in restoring historic buildings.",
+          "translation": "歴史的建造物の修復に専門知識を持つ相談役を雇った。",
+          "clue": "restoring historic buildings という専門分野",
+          "options": [
+            706,
+            740,
+            745,
+            702
+          ]
+        },
+        {
+          "id": "706-2",
+          "sentence": "Her technical _____ allowed her to solve a problem that puzzled the rest of the team.",
+          "translation": "彼女の専門技術で他の皆を悩ませた問題が解決できた。",
+          "clue": "他の人が解けない技術問題を解決する力",
+          "options": [
+            706,
+            740,
+            745,
+            702
+          ]
+        },
+        {
+          "id": "706-3",
+          "sentence": "This task requires medical _____, so it should be handled by a qualified specialist.",
+          "translation": "この作業は医学の専門知識を要するため資格のある専門家が扱うべきだ。",
+          "clue": "qualified specialist が必要な知識",
+          "options": [
+            706,
+            740,
+            745,
+            702
+          ]
+        },
+        {
+          "id": "706-4",
+          "sentence": "The firm lacks the _____ needed to design the bridge safely.",
+          "translation": "会社には橋を安全に設計するのに必要な専門技術がない。",
+          "clue": "design the bridge safely に必要な技術",
+          "options": [
+            706,
+            740,
+            745,
+            702
+          ]
+        },
+        {
+          "id": "706-5",
+          "sentence": "Years of research gave her considerable _____ in language learning.",
+          "translation": "長年の研究で彼女は言語学習に相当の専門知識を得た。",
+          "clue": "Years of research で培った専門性",
+          "options": [
+            706,
+            740,
+            745,
+            702
+          ]
+        }
+      ]
+    },
+    {
+      "id": 707,
+      "word": "renowned",
+      "pos": "形容詞",
+      "meaning": "有名な、高名な",
+      "variants": [
+        {
+          "id": "707-1",
+          "sentence": "A _____ pianist who has performed in concert halls worldwide will visit the school.",
+          "translation": "世界各地の演奏会場で公演した著名なピアニストが学校を訪れる。",
+          "clue": "concert halls worldwide と広く知られる演奏家",
+          "options": [
+            707,
+            720,
+            734,
+            741
+          ]
+        },
+        {
+          "id": "707-2",
+          "sentence": "The region is _____ for its vineyards and attracts visitors from across the globe.",
+          "translation": "その地方はブドウ畑で有名で世界中から来訪者を集める。",
+          "clue": "visitors from across the globe と名声",
+          "options": [
+            707,
+            720,
+            734,
+            741
+          ]
+        },
+        {
+          "id": "707-3",
+          "sentence": "She trained under a _____ chef whose name is familiar to food lovers everywhere.",
+          "translation": "彼女は各地の食通に知られる有名シェフの下で修業した。",
+          "clue": "name is familiar と知名度",
+          "options": [
+            707,
+            720,
+            734,
+            741
+          ]
+        },
+        {
+          "id": "707-4",
+          "sentence": "The museum displays work by _____ artists recognized around the world.",
+          "translation": "博物館は世界中で認められる著名な芸術家の作品を展示する。",
+          "clue": "recognized around the world と名高い",
+          "options": [
+            707,
+            720,
+            734,
+            741
+          ]
+        },
+        {
+          "id": "707-5",
+          "sentence": "This university is internationally _____ for its pioneering research.",
+          "translation": "この大学は先駆的研究によって国際的に名高い。",
+          "clue": "internationally と研究に対する名声",
+          "options": [
+            707,
+            720,
+            734,
+            741
+          ]
+        }
+      ]
+    },
+    {
+      "id": 708,
+      "word": "prototype",
+      "pos": "名詞",
+      "meaning": "試作品",
+      "variants": [
+        {
+          "id": "708-1",
+          "sentence": "Engineers tested a working _____ before approving the design for mass production.",
+          "translation": "技術者は量産用設計を承認する前に動く試作品を試した。",
+          "clue": "before mass production のテスト用モデル",
+          "options": [
+            708,
+            721,
+            728,
+            737
+          ]
+        },
+        {
+          "id": "708-2",
+          "sentence": "The first _____ revealed a weak hinge that was fixed in later versions.",
+          "translation": "最初の試作品で弱い蝶番が分かり後の版で直された。",
+          "clue": "first と後の版を作る前の試作",
+          "options": [
+            708,
+            721,
+            728,
+            737
+          ]
+        },
+        {
+          "id": "708-3",
+          "sentence": "Investors were shown a _____ of the device rather than a finished product.",
+          "translation": "投資家には完成品でなく装置の試作品が示された。",
+          "clue": "rather than a finished product と試作段階",
+          "options": [
+            708,
+            721,
+            728,
+            737
+          ]
+        },
+        {
+          "id": "708-4",
+          "sentence": "The team built a cardboard _____ to explore the shape before using expensive materials.",
+          "translation": "高価な素材を使う前に形を検討するためチームは段ボールの試作品を作った。",
+          "clue": "before using expensive materials と形の試験",
+          "options": [
+            708,
+            721,
+            728,
+            737
+          ]
+        },
+        {
+          "id": "708-5",
+          "sentence": "Feedback from users of the _____ will guide the final design.",
+          "translation": "試作品の利用者の意見が最終設計に生かされる。",
+          "clue": "will guide the final design と完成前のモデル",
+          "options": [
+            708,
+            721,
+            728,
+            737
+          ]
+        }
+      ]
+    },
+    {
+      "id": 709,
+      "word": "showcase",
+      "pos": "動詞",
+      "meaning": "披露する",
+      "variants": [
+        {
+          "id": "709-1",
+          "sentence": "The exhibition will _____ the students' best work for visitors to admire.",
+          "translation": "展示会は来訪者に鑑賞してもらうため学生の優秀作を披露する。",
+          "clue": "best work for visitors to admire と公開",
+          "options": [
+            709,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "709-2",
+          "sentence": "The trade fair gives manufacturers a chance to _____ their latest products.",
+          "translation": "見本市は製造業者に最新製品を披露する機会を与える。",
+          "clue": "trade fair と新製品の紹介",
+          "options": [
+            709,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "709-3",
+          "sentence": "The festival aims to _____ local talent through concerts and performances.",
+          "translation": "祭典は演奏や公演を通じ地元の才能を披露することを目指す。",
+          "clue": "concerts and performances で才能を見せる",
+          "options": [
+            709,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "709-4",
+          "sentence": "We redesigned the website to _____ successful projects and attract new clients.",
+          "translation": "成功した案件を披露し新規顧客を集めるためサイトを改修した。",
+          "clue": "successful projects を見せて顧客を集める",
+          "options": [
+            709,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "709-5",
+          "sentence": "The demonstration kitchen will _____ the chef's skills in front of a live audience.",
+          "translation": "実演厨房は観客の前で料理人の腕を披露する。",
+          "clue": "skills in front of a live audience と腕前を見せる",
+          "options": [
+            709,
+            715,
+            736,
+            717
+          ]
+        }
+      ]
+    },
+    {
+      "id": 710,
+      "word": "garment",
+      "pos": "名詞",
+      "meaning": "衣服",
+      "variants": [
+        {
+          "id": "710-1",
+          "sentence": "Check the care label before washing this delicate _____.",
+          "translation": "この繊細な衣服を洗う前に取り扱い表示を確認してください。",
+          "clue": "care label と洗濯する衣服",
+          "options": [
+            710,
+            737,
+            708,
+            716
+          ]
+        },
+        {
+          "id": "710-2",
+          "sentence": "Every _____ in the collection is sewn by hand, from coats to dresses.",
+          "translation": "コートからドレスまでコレクションの衣服はすべて手縫いだ。",
+          "clue": "coats to dresses が衣服の例",
+          "options": [
+            710,
+            737,
+            708,
+            716
+          ]
+        },
+        {
+          "id": "710-3",
+          "sentence": "The tailor adjusted the _____ so that it fitted the customer's shoulders.",
+          "translation": "仕立て屋は客の肩に合うよう衣服を直した。",
+          "clue": "tailor と身体に合わせる衣服",
+          "options": [
+            710,
+            737,
+            708,
+            716
+          ]
+        },
+        {
+          "id": "710-4",
+          "sentence": "This protective _____ covers the worker's body from neck to ankle.",
+          "translation": "この防護服は作業員の首から足首まで覆う。",
+          "clue": "covers the body と身に着ける服",
+          "options": [
+            710,
+            737,
+            708,
+            716
+          ]
+        },
+        {
+          "id": "710-5",
+          "sentence": "The factory can produce a finished _____ in under twenty minutes.",
+          "translation": "工場は20分足らずで衣服を1着仕上げられる。",
+          "clue": "produce a finished と衣服の製造",
+          "options": [
+            710,
+            737,
+            708,
+            716
+          ]
+        }
+      ]
+    },
+    {
+      "id": 711,
+      "word": "plumbing",
+      "pos": "名詞",
+      "meaning": "配管（設備）、配管工事、配管業",
+      "variants": [
+        {
+          "id": "711-1",
+          "sentence": "The apartment's _____ needs repair because several pipes are leaking.",
+          "translation": "何本かの管が漏れているため部屋の配管設備は修理が必要だ。",
+          "clue": "several pipes are leaking と配管の不具合",
+          "options": [
+            711,
+            721,
+            723,
+            743
+          ]
+        },
+        {
+          "id": "711-2",
+          "sentence": "Installing a new bathroom requires electrical work and _____.",
+          "translation": "新しい浴室を設けるには電気工事と配管工事が必要だ。",
+          "clue": "bathroom と水を通す設備の工事",
+          "options": [
+            711,
+            721,
+            723,
+            743
+          ]
+        },
+        {
+          "id": "711-3",
+          "sentence": "He learned _____ so he could install water lines and drainage systems.",
+          "translation": "水道管や排水設備を設置できるよう彼は配管技術を学んだ。",
+          "clue": "water lines and drainage systems を扱う技能",
+          "options": [
+            711,
+            721,
+            723,
+            743
+          ]
+        },
+        {
+          "id": "711-4",
+          "sentence": "The hotel had to shut off the water while its _____ was being replaced.",
+          "translation": "配管設備を交換する間ホテルは断水しなければならなかった。",
+          "clue": "shut off the water と水道設備",
+          "options": [
+            711,
+            721,
+            723,
+            743
+          ]
+        },
+        {
+          "id": "711-5",
+          "sentence": "Modern _____ brings clean water into the house and carries waste water away.",
+          "translation": "現代の配管設備は家へ清潔な水を送り排水を運び出す。",
+          "clue": "brings clean water and carries waste water と配管の機能",
+          "options": [
+            711,
+            721,
+            723,
+            743
+          ]
+        }
+      ]
+    },
+    {
+      "id": 712,
+      "word": "spokesperson",
+      "pos": "名詞",
+      "meaning": "広報担当者",
+      "variants": [
+        {
+          "id": "712-1",
+          "sentence": "A company _____ answered reporters' questions at the press conference.",
+          "translation": "会社の広報担当者が記者会見で質問に答えた。",
+          "clue": "answered reporters' questions と対外説明の役割",
+          "options": [
+            712,
+            703,
+            749,
+            708
+          ]
+        },
+        {
+          "id": "712-2",
+          "sentence": "The minister's _____ issued a statement explaining the decision.",
+          "translation": "大臣の報道担当者が決定を説明する声明を出した。",
+          "clue": "issued a statement と公式説明",
+          "options": [
+            712,
+            703,
+            749,
+            708
+          ]
+        },
+        {
+          "id": "712-3",
+          "sentence": "Only the authorized _____ may comment to the media on behalf of the organization.",
+          "translation": "組織を代表して報道機関へ話せるのは認められた広報担当者だけだ。",
+          "clue": "to the media on behalf of the organization と代表発言",
+          "options": [
+            712,
+            703,
+            749,
+            708
+          ]
+        },
+        {
+          "id": "712-4",
+          "sentence": "Journalists contacted the airline's _____ for an official response.",
+          "translation": "記者たちは公式回答を求め航空会社の広報担当者へ連絡した。",
+          "clue": "official response を報道機関に伝える人",
+          "options": [
+            712,
+            703,
+            749,
+            708
+          ]
+        },
+        {
+          "id": "712-5",
+          "sentence": "As the team's _____, she presented its position during the televised interview.",
+          "translation": "チームの広報担当者として彼女はテレビ取材で立場を説明した。",
+          "clue": "presented its position during an interview と対外発言",
+          "options": [
+            712,
+            703,
+            749,
+            708
+          ]
+        }
+      ]
+    },
+    {
+      "id": 713,
+      "word": "verify",
+      "pos": "動詞",
+      "meaning": "（間違いがないかを）確認する、証明する",
+      "variants": [
+        {
+          "id": "713-1",
+          "sentence": "Please _____ your email address by entering the code we sent you.",
+          "translation": "送信したコードを入力してメールアドレスを確認してください。",
+          "clue": "entering the code で正しさを確認",
+          "options": [
+            713,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "713-2",
+          "sentence": "The clerk will _____ your identity by checking your passport.",
+          "translation": "係員はパスポートを照合して本人確認を行う。",
+          "clue": "checking your passport と身元の確認",
+          "options": [
+            713,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "713-3",
+          "sentence": "We need to _____ the figures against the original receipts before submitting the report.",
+          "translation": "報告書提出前に元の領収書と照合して数値を確認する必要がある。",
+          "clue": "against the original receipts と正確さの照合",
+          "options": [
+            713,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "713-4",
+          "sentence": "The editor contacted a second source to _____ the accuracy of the story.",
+          "translation": "編集者は記事の正確さを確認するため別の情報源に連絡した。",
+          "clue": "accuracy と独立した情報源での確認",
+          "options": [
+            713,
+            715,
+            736,
+            717
+          ]
+        },
+        {
+          "id": "713-5",
+          "sentence": "Before sending payment, _____ that the account details are correct.",
+          "translation": "送金する前に口座情報が正しいことを確認してください。",
+          "clue": "details are correct と誤りの有無を確認",
+          "options": [
+            713,
+            715,
+            736,
+            717
+          ]
+        }
+      ]
+    },
+    {
+      "id": 714,
+      "word": "state-of-the-art",
+      "pos": "形容詞",
+      "meaning": "最新式の、最先端の",
+      "variants": [
+        {
+          "id": "714-1",
+          "sentence": "The hospital installed _____ scanners using the newest imaging technology available.",
+          "translation": "病院は利用できる最新の画像技術を使った最先端の検査装置を導入した。",
+          "clue": "newest imaging technology available と最新技術",
+          "options": [
+            714,
+            741,
+            734,
+            718
+          ]
+        },
+        {
+          "id": "714-2",
+          "sentence": "This _____ laboratory has equipment more advanced than any previously used here.",
+          "translation": "この最先端研究所には従来のどれより進んだ設備がある。",
+          "clue": "more advanced than any previously used と技術の先進性",
+          "options": [
+            714,
+            741,
+            734,
+            718
+          ]
+        },
+        {
+          "id": "714-3",
+          "sentence": "The new theater features a _____ sound system built with the latest digital technology.",
+          "translation": "新劇場は最新デジタル技術による最先端音響設備を備える。",
+          "clue": "latest digital technology と最新式",
+          "options": [
+            714,
+            741,
+            734,
+            718
+          ]
+        },
+        {
+          "id": "714-4",
+          "sentence": "Engineers demonstrated a _____ robot representing the most recent advances in automation.",
+          "translation": "技術者は自動化の最新成果を示す最先端ロボットを実演した。",
+          "clue": "most recent advances と先端技術",
+          "options": [
+            714,
+            741,
+            734,
+            718
+          ]
+        },
+        {
+          "id": "714-5",
+          "sentence": "The facility replaced outdated tools with _____ manufacturing equipment.",
+          "translation": "施設は旧式工具を最先端の製造設備に置き換えた。",
+          "clue": "outdated tools との対比",
+          "options": [
+            714,
+            741,
+            734,
+            718
+          ]
+        }
+      ]
+    },
+    {
+      "id": 715,
+      "word": "reimburse",
+      "pos": "動詞",
+      "meaning": "払い戻す",
+      "variants": [
+        {
+          "id": "715-1",
+          "sentence": "The company will _____ employees for approved travel costs if they submit receipts.",
+          "translation": "領収書を提出すれば会社は承認済みの旅費を従業員に払い戻す。",
+          "clue": "travel costs と領収書に基づく立替金の返金",
+          "options": [
+            715,
+            722,
+            739,
+            717
+          ]
+        },
+        {
+          "id": "715-2",
+          "sentence": "Please keep your taxi receipt so we can _____ you for the fare.",
+          "translation": "運賃を払い戻せるようタクシーの領収書を保管してください。",
+          "clue": "fare と支払済み運賃の精算",
+          "options": [
+            715,
+            722,
+            739,
+            717
+          ]
+        },
+        {
+          "id": "715-3",
+          "sentence": "The insurer agreed to _____ the homeowner for the repair expenses.",
+          "translation": "保険会社は家の持ち主に修理費を払い戻すことに合意した。",
+          "clue": "repair expenses を支払った人への返金",
+          "options": [
+            715,
+            722,
+            739,
+            717
+          ]
+        },
+        {
+          "id": "715-4",
+          "sentence": "We will _____ you for the materials you bought on the team's behalf.",
+          "translation": "チームの代わりに購入した材料費を払い戻します。",
+          "clue": "bought on the team's behalf と立て替えた費用",
+          "options": [
+            715,
+            722,
+            739,
+            717
+          ]
+        },
+        {
+          "id": "715-5",
+          "sentence": "The organizer promised to _____ speakers for their hotel bills.",
+          "translation": "主催者は講演者に宿泊費を払い戻すと約束した。",
+          "clue": "hotel bills と講演者が負担した費用",
+          "options": [
+            715,
+            722,
+            739,
+            717
+          ]
+        }
+      ]
+    },
+    {
+      "id": 716,
+      "word": "cuisine",
+      "pos": "名詞",
+      "meaning": "料理（法）",
+      "variants": [
+        {
+          "id": "716-1",
+          "sentence": "The restaurant specializes in regional Italian _____, including handmade pasta.",
+          "translation": "その店は手打ちパスタなどイタリアの郷土料理を専門とする。",
+          "clue": "Italian と地域の料理",
+          "options": [
+            716,
+            711,
+            706,
+            729
+          ]
+        },
+        {
+          "id": "716-2",
+          "sentence": "Travelers can sample local _____ at stalls serving traditional dishes.",
+          "translation": "旅行者は伝統料理を出す屋台で地元料理を味わえる。",
+          "clue": "traditional dishes と地域の食文化",
+          "options": [
+            716,
+            711,
+            706,
+            729
+          ]
+        },
+        {
+          "id": "716-3",
+          "sentence": "Her book explores the spices and techniques used in Indian _____.",
+          "translation": "彼女の本はインド料理で使う香辛料と技法を紹介する。",
+          "clue": "spices and techniques used in Indian と料理法",
+          "options": [
+            716,
+            711,
+            706,
+            729
+          ]
+        },
+        {
+          "id": "716-4",
+          "sentence": "The menu combines elements of Japanese and French _____.",
+          "translation": "献立は日本料理とフランス料理の要素を組み合わせている。",
+          "clue": "Japanese and French と各国の料理",
+          "options": [
+            716,
+            711,
+            706,
+            729
+          ]
+        },
+        {
+          "id": "716-5",
+          "sentence": "The city is known for its diverse _____, with food from many cultures.",
+          "translation": "その都市は多文化の食べ物がそろう多様な料理で知られる。",
+          "clue": "food from many cultures と料理の多様性",
+          "options": [
+            716,
+            711,
+            706,
+            729
+          ]
+        }
+      ]
+    },
+    {
+      "id": 717,
+      "word": "discontinue",
+      "pos": "動詞",
+      "meaning": "生産をやめる、中止する",
+      "variants": [
+        {
+          "id": "717-1",
+          "sentence": "The manufacturer will _____ this model permanently when the new version launches.",
+          "translation": "新版発売時に製造元はこの機種の生産を永久に終了する。",
+          "clue": "permanently と生産終了",
+          "options": [
+            717,
+            709,
+            715,
+            722
+          ]
+        },
+        {
+          "id": "717-2",
+          "sentence": "The bank plans to _____ the paper service and offer only online statements.",
+          "translation": "銀行は紙のサービスを廃止しオンライン明細だけにする計画だ。",
+          "clue": "offer only online statements と従来サービスの終了",
+          "options": [
+            717,
+            709,
+            715,
+            722
+          ]
+        },
+        {
+          "id": "717-3",
+          "sentence": "Because demand has fallen, we will _____ the product rather than make another batch.",
+          "translation": "需要減のため次を製造せずその製品を生産終了にする。",
+          "clue": "rather than make another batch と製造をやめる",
+          "options": [
+            717,
+            709,
+            715,
+            722
+          ]
+        },
+        {
+          "id": "717-4",
+          "sentence": "The company decided to _____ the free trial after it proved too costly.",
+          "translation": "費用がかかりすぎたため会社は無料体験の中止を決めた。",
+          "clue": "too costly と提供をやめる判断",
+          "options": [
+            717,
+            709,
+            715,
+            722
+          ]
+        },
+        {
+          "id": "717-5",
+          "sentence": "The publisher will _____ the print edition, with next month's issue being the last.",
+          "translation": "来月号を最後に出版社は紙版の刊行を終了する。",
+          "clue": "next month's issue being the last と継続の終了",
+          "options": [
+            717,
+            709,
+            715,
+            722
+          ]
+        }
+      ]
+    },
+    {
+      "id": 718,
+      "word": "culinary",
+      "pos": "形容詞",
+      "meaning": "料理の、調理の",
+      "variants": [
+        {
+          "id": "718-1",
+          "sentence": "She enrolled in a _____ school to train as a professional chef.",
+          "translation": "料理人になるため彼女は料理学校に入学した。",
+          "clue": "train as a professional chef と調理の教育",
+          "options": [
+            718,
+            741,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "718-2",
+          "sentence": "The festival celebrates the region's _____ traditions through cooking demonstrations.",
+          "translation": "祭典は調理実演で地域の食の伝統を紹介する。",
+          "clue": "cooking demonstrations と料理の伝統",
+          "options": [
+            718,
+            741,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "718-3",
+          "sentence": "Years in restaurant kitchens helped him develop exceptional _____ skills.",
+          "translation": "飲食店の厨房での長年の経験で彼は優れた調理技能を得た。",
+          "clue": "restaurant kitchens と調理の技能",
+          "options": [
+            718,
+            741,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "718-4",
+          "sentence": "The tour includes a _____ workshop where guests learn to prepare local dishes.",
+          "translation": "ツアーには地元料理の作り方を学ぶ料理講習が含まれる。",
+          "clue": "learn to prepare local dishes と調理講習",
+          "options": [
+            718,
+            741,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "718-5",
+          "sentence": "Her _____ career began with an apprenticeship in a small bakery.",
+          "translation": "彼女の料理の仕事は小さなパン屋での見習いから始まった。",
+          "clue": "apprenticeship in a bakery と食に関する職歴",
+          "options": [
+            718,
+            741,
+            720,
+            734
+          ]
+        }
+      ]
+    },
+    {
+      "id": 719,
+      "word": "pottery",
+      "pos": "名詞",
+      "meaning": "陶芸、陶器（類）",
+      "variants": [
+        {
+          "id": "719-1",
+          "sentence": "At the _____ workshop, students shape clay into bowls and fire them in a kiln.",
+          "translation": "陶芸教室で学生は粘土を鉢の形にして窯で焼く。",
+          "clue": "shape clay and fire in a kiln と陶芸工程",
+          "options": [
+            719,
+            726,
+            745,
+            704
+          ]
+        },
+        {
+          "id": "719-2",
+          "sentence": "The museum's _____ collection includes ancient cups and earthenware jars.",
+          "translation": "博物館の陶器コレクションには古代の杯や土器の壺がある。",
+          "clue": "cups and earthenware jars が陶器の例",
+          "options": [
+            719,
+            726,
+            745,
+            704
+          ]
+        },
+        {
+          "id": "719-3",
+          "sentence": "She sells handmade _____, such as glazed plates and ceramic mugs.",
+          "translation": "彼女は釉薬をかけた皿や陶器のマグなど手作り陶器を売る。",
+          "clue": "glazed plates and ceramic mugs と陶器類",
+          "options": [
+            719,
+            726,
+            745,
+            704
+          ]
+        },
+        {
+          "id": "719-4",
+          "sentence": "He took up _____ as a hobby and bought a wheel for shaping clay.",
+          "translation": "趣味で陶芸を始めた彼は粘土を成形するろくろを買った。",
+          "clue": "wheel for shaping clay と陶芸の道具",
+          "options": [
+            719,
+            726,
+            745,
+            704
+          ]
+        },
+        {
+          "id": "719-5",
+          "sentence": "The town has produced _____ for centuries using clay from the nearby river.",
+          "translation": "その町は近くの川の粘土で何世紀も陶器を生産してきた。",
+          "clue": "using clay と陶器の生産",
+          "options": [
+            719,
+            726,
+            745,
+            704
+          ]
+        }
+      ]
+    },
+    {
+      "id": 720,
+      "word": "defective",
+      "pos": "形容詞",
+      "meaning": "欠陥のある、不完全な",
+      "variants": [
+        {
+          "id": "720-1",
+          "sentence": "The kettle is _____; its switch fails to turn off when the water boils.",
+          "translation": "湯が沸いても切れないのでそのやかんには欠陥がある。",
+          "clue": "switch fails と機能の不具合",
+          "options": [
+            720,
+            724,
+            707,
+            741
+          ]
+        },
+        {
+          "id": "720-2",
+          "sentence": "Customers may return any _____ item that does not function as promised.",
+          "translation": "約束どおりに機能しない不良品は返品できる。",
+          "clue": "does not function as promised と欠陥",
+          "options": [
+            720,
+            724,
+            707,
+            741
+          ]
+        },
+        {
+          "id": "720-3",
+          "sentence": "The factory recalled the toys after discovering _____ batteries inside them.",
+          "translation": "電池の欠陥が見つかり工場は玩具を回収した。",
+          "clue": "recalled と製品内部の不良",
+          "options": [
+            720,
+            724,
+            707,
+            741
+          ]
+        },
+        {
+          "id": "720-4",
+          "sentence": "A _____ valve allowed gas to escape, so the technician replaced it.",
+          "translation": "欠陥のある弁からガスが漏れ技術者が交換した。",
+          "clue": "allowed gas to escape と機器の不具合",
+          "options": [
+            720,
+            724,
+            707,
+            741
+          ]
+        },
+        {
+          "id": "720-5",
+          "sentence": "The inspection found that one part was _____ and could break during normal use.",
+          "translation": "検査で1部品に欠陥があり通常使用で壊れ得ると分かった。",
+          "clue": "could break during normal use と欠陥",
+          "options": [
+            720,
+            724,
+            707,
+            741
+          ]
+        }
+      ]
+    },
+    {
+      "id": 721,
+      "word": "portfolio",
+      "pos": "名詞",
+      "meaning": "作品集、製品（サービス）一覧、有価証券（一覧）",
+      "variants": [
+        {
+          "id": "721-1",
+          "sentence": "Bring a _____ of your best drawings so the interviewer can assess your design skills.",
+          "translation": "面接官が技能を評価できるよう優れた絵を集めた作品集を持参してください。",
+          "clue": "best drawings と技能を見せる作品集",
+          "options": [
+            721,
+            735,
+            716,
+            732
+          ]
+        },
+        {
+          "id": "721-2",
+          "sentence": "The photographer updated her online _____ with images from recent assignments.",
+          "translation": "写真家は最近の仕事の画像をオンライン作品集に追加した。",
+          "clue": "images from recent assignments と写真作品の集まり",
+          "options": [
+            721,
+            735,
+            716,
+            732
+          ]
+        },
+        {
+          "id": "721-3",
+          "sentence": "The company expanded its product _____ by adding several new services.",
+          "translation": "新サービスを加えて会社は製品・サービスの一覧を拡充した。",
+          "clue": "adding several new services と提供内容の集まり",
+          "options": [
+            721,
+            735,
+            716,
+            732
+          ]
+        },
+        {
+          "id": "721-4",
+          "sentence": "His investment _____ contains stocks and bonds from many different companies.",
+          "translation": "彼の投資ポートフォリオには多数の会社の株式と債券がある。",
+          "clue": "stocks and bonds と保有する有価証券",
+          "options": [
+            721,
+            735,
+            716,
+            732
+          ]
+        },
+        {
+          "id": "721-5",
+          "sentence": "The architect's _____ shows photographs and plans of buildings she has designed.",
+          "translation": "建築家の作品集は設計した建物の写真と図面を載せている。",
+          "clue": "photographs and plans of buildings と設計実績の集まり",
+          "options": [
+            721,
+            735,
+            716,
+            732
+          ]
+        }
+      ]
+    },
+    {
+      "id": 722,
+      "word": "browse",
+      "pos": "動詞",
+      "meaning": "（店などで）見て回る、閲覧する、拾い読みする",
+      "variants": [
+        {
+          "id": "722-1",
+          "sentence": "We had an hour to _____ the bookshop without looking for any particular title.",
+          "translation": "特定の本を探さず書店を見て回る時間が1時間あった。",
+          "clue": "without looking for any particular title と気軽に見て回る",
+          "options": [
+            722,
+            715,
+            739,
+            736
+          ]
+        },
+        {
+          "id": "722-2",
+          "sentence": "You can _____ our online catalog before deciding what to buy.",
+          "translation": "買う物を決める前にオンラインカタログを閲覧できます。",
+          "clue": "before deciding what to buy と商品を眺める",
+          "options": [
+            722,
+            715,
+            739,
+            736
+          ]
+        },
+        {
+          "id": "722-3",
+          "sentence": "She likes to _____ through magazines while waiting for her appointment.",
+          "translation": "予約を待つ間、彼女は雑誌を拾い読みするのが好きだ。",
+          "clue": "through magazines と気軽な拾い読み",
+          "options": [
+            722,
+            715,
+            739,
+            736
+          ]
+        },
+        {
+          "id": "722-4",
+          "sentence": "Visitors are welcome to _____ the market stalls even if they do not buy anything.",
+          "translation": "何も買わなくても来訪者は市場の屋台を見て回れる。",
+          "clue": "even if they do not buy anything と見物",
+          "options": [
+            722,
+            715,
+            739,
+            736
+          ]
+        },
+        {
+          "id": "722-5",
+          "sentence": "I will _____ the website for ideas rather than read every page closely.",
+          "translation": "全ページを詳しく読むのでなく着想を求めサイトを見て回る。",
+          "clue": "rather than read every page closely とざっと閲覧",
+          "options": [
+            722,
+            715,
+            739,
+            736
+          ]
+        }
+      ]
+    },
+    {
+      "id": 723,
+      "word": "pastry",
+      "pos": "名詞",
+      "meaning": "（パイやケーキなどの）焼き菓子",
+      "variants": [
+        {
+          "id": "723-1",
+          "sentence": "She ordered a flaky _____ filled with apple to eat with her coffee.",
+          "translation": "コーヒーのお供にリンゴ入りのサクサクした焼き菓子を注文した。",
+          "clue": "flaky and filled with apple と焼き菓子",
+          "options": [
+            723,
+            710,
+            708,
+            737
+          ]
+        },
+        {
+          "id": "723-2",
+          "sentence": "The bakery's display included a small _____ topped with cream and berries.",
+          "translation": "パン屋の陳列にはクリームとベリーを載せた小さな焼き菓子があった。",
+          "clue": "topped with cream and berries と菓子の特徴",
+          "options": [
+            723,
+            710,
+            708,
+            737
+          ]
+        },
+        {
+          "id": "723-3",
+          "sentence": "A _____ chef prepared delicate tarts for the wedding reception.",
+          "translation": "菓子職人が披露宴用の繊細なタルトを作った。",
+          "clue": "prepared delicate tarts と菓子作りの専門家",
+          "options": [
+            723,
+            710,
+            708,
+            737
+          ]
+        },
+        {
+          "id": "723-4",
+          "sentence": "The warm _____ had a crisp outer layer and a soft chocolate center.",
+          "translation": "温かい焼き菓子は外がカリッとして中のチョコが柔らかかった。",
+          "clue": "crisp outer layer and chocolate center と焼き菓子",
+          "options": [
+            723,
+            710,
+            708,
+            737
+          ]
+        },
+        {
+          "id": "723-5",
+          "sentence": "For dessert, choose a fruit _____ from the tray beside the cakes.",
+          "translation": "デザートはケーキ横のトレーからフルーツの焼き菓子を選んでください。",
+          "clue": "dessert とトレーに並ぶ菓子",
+          "options": [
+            723,
+            710,
+            708,
+            737
+          ]
+        }
+      ]
+    },
+    {
+      "id": 724,
+      "word": "durable",
+      "pos": "形容詞",
+      "meaning": "耐久性のある、長持ちする",
+      "variants": [
+        {
+          "id": "724-1",
+          "sentence": "The bag is made from _____ fabric that withstands years of daily use.",
+          "translation": "かばんは何年もの日常使用に耐える丈夫な布でできている。",
+          "clue": "withstands years of daily use と長持ち",
+          "options": [
+            724,
+            707,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "724-2",
+          "sentence": "We need _____ floor tiles that will not crack under heavy traffic.",
+          "translation": "多くの通行で割れない耐久性ある床タイルが必要だ。",
+          "clue": "will not crack under heavy traffic と壊れにくさ",
+          "options": [
+            724,
+            707,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "724-3",
+          "sentence": "These _____ tools remain reliable even after repeated use in harsh conditions.",
+          "translation": "これらの丈夫な工具は過酷な環境で繰り返し使っても頼れる。",
+          "clue": "repeated use in harsh conditions と耐久性",
+          "options": [
+            724,
+            707,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "724-4",
+          "sentence": "The outdoor furniture is _____ enough to survive years of rain and sun.",
+          "translation": "屋外家具は長年の雨や日差しに耐えられるほど丈夫だ。",
+          "clue": "survive years of rain and sun と長持ち",
+          "options": [
+            724,
+            707,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "724-5",
+          "sentence": "Choose a _____ suitcase whose wheels will not break after just a few trips.",
+          "translation": "数回の旅行で車輪が壊れない丈夫なスーツケースを選んでください。",
+          "clue": "wheels will not break と耐久性",
+          "options": [
+            724,
+            707,
+            720,
+            734
+          ]
+        }
+      ]
+    },
+    {
+      "id": 725,
+      "word": "disruption",
+      "pos": "名詞",
+      "meaning": "混乱、中断",
+      "variants": [
+        {
+          "id": "725-1",
+          "sentence": "A power failure caused major _____ to the train service, stopping all departures.",
+          "translation": "停電が鉄道運行に大きな混乱を起こし全出発が止まった。",
+          "clue": "stopping all departures と運行の中断",
+          "options": [
+            725,
+            716,
+            721,
+            743
+          ]
+        },
+        {
+          "id": "725-2",
+          "sentence": "Construction will take place at night to avoid _____ to daytime business.",
+          "translation": "昼の営業を妨げないよう工事は夜に行う。",
+          "clue": "avoid と通常営業への支障",
+          "options": [
+            725,
+            716,
+            721,
+            743
+          ]
+        },
+        {
+          "id": "725-3",
+          "sentence": "The sudden network outage created _____ across the office as work came to a halt.",
+          "translation": "急な回線障害で仕事が止まり職場全体が混乱した。",
+          "clue": "work came to a halt と業務中断",
+          "options": [
+            725,
+            716,
+            721,
+            743
+          ]
+        },
+        {
+          "id": "725-4",
+          "sentence": "We moved the class to another room after noise caused repeated _____.",
+          "translation": "騒音で繰り返し授業が中断されたため別室へ移った。",
+          "clue": "noise と授業を妨げる中断",
+          "options": [
+            725,
+            716,
+            721,
+            743
+          ]
+        },
+        {
+          "id": "725-5",
+          "sentence": "The strike led to widespread _____ of deliveries, with many parcels delayed.",
+          "translation": "ストは配送全体の混乱を招き多くの荷物が遅れた。",
+          "clue": "many parcels delayed と通常配送への支障",
+          "options": [
+            725,
+            716,
+            721,
+            743
+          ]
+        }
+      ]
+    },
+    {
+      "id": 726,
+      "word": "transit",
+      "pos": "名詞",
+      "meaning": "輸送、交通機関",
+      "variants": [
+        {
+          "id": "726-1",
+          "sentence": "The fragile vase was damaged in _____ between the warehouse and the customer.",
+          "translation": "倉庫から顧客への輸送中に壊れやすい花瓶が破損した。",
+          "clue": "between warehouse and customer と輸送中",
+          "options": [
+            726,
+            719,
+            706,
+            745
+          ]
+        },
+        {
+          "id": "726-2",
+          "sentence": "The package is still in _____ and has not reached the destination depot.",
+          "translation": "荷物はまだ輸送中で目的地の集配所に着いていない。",
+          "clue": "has not reached the destination と移動中",
+          "options": [
+            726,
+            719,
+            706,
+            745
+          ]
+        },
+        {
+          "id": "726-3",
+          "sentence": "The city is investing in public _____, including buses and light rail.",
+          "translation": "市はバスや軽量鉄道など公共交通機関に投資している。",
+          "clue": "buses and light rail と公共交通",
+          "options": [
+            726,
+            719,
+            706,
+            745
+          ]
+        },
+        {
+          "id": "726-4",
+          "sentence": "Goods must be securely packed to prevent movement during _____.",
+          "translation": "輸送中に動かないよう商品をしっかり梱包しなければならない。",
+          "clue": "securely packed と運ぶ間の保護",
+          "options": [
+            726,
+            719,
+            706,
+            745
+          ]
+        },
+        {
+          "id": "726-5",
+          "sentence": "The new ticket can be used on several forms of urban _____.",
+          "translation": "新しい乗車券は複数の都市交通機関で使える。",
+          "clue": "ticket can be used と乗り物での移動",
+          "options": [
+            726,
+            719,
+            706,
+            745
+          ]
+        }
+      ]
+    },
+    {
+      "id": 727,
+      "word": "textile",
+      "pos": "名詞",
+      "meaning": "繊維、織物、布地",
+      "variants": [
+        {
+          "id": "727-1",
+          "sentence": "The _____ factory weaves cotton and wool into cloth.",
+          "translation": "繊維工場は綿と羊毛を織って布にする。",
+          "clue": "weaves cotton and wool into cloth と繊維産業",
+          "options": [
+            727,
+            718,
+            734,
+            720
+          ]
+        },
+        {
+          "id": "727-2",
+          "sentence": "She studied _____ design to learn how patterns are created for fabrics.",
+          "translation": "布の模様の作り方を学ぶため彼女はテキスタイルデザインを学んだ。",
+          "clue": "patterns for fabrics と布地の設計",
+          "options": [
+            727,
+            718,
+            734,
+            720
+          ]
+        },
+        {
+          "id": "727-3",
+          "sentence": "The museum examines the _____ industry, from spinning yarn to weaving fabric.",
+          "translation": "博物館は糸紡ぎから製織まで繊維産業を紹介する。",
+          "clue": "spinning yarn and weaving fabric と繊維産業",
+          "options": [
+            727,
+            718,
+            734,
+            720
+          ]
+        },
+        {
+          "id": "727-4",
+          "sentence": "The company supplies _____ manufacturers with dyes for coloring cloth.",
+          "translation": "会社は繊維メーカーへ布を染める染料を供給する。",
+          "clue": "dyes for coloring cloth と布地の製造",
+          "options": [
+            727,
+            718,
+            734,
+            720
+          ]
+        },
+        {
+          "id": "727-5",
+          "sentence": "This laboratory tests _____ fibers to determine how well a fabric resists tearing.",
+          "translation": "研究所は布地の引き裂き耐性を調べるため織物の繊維を試験する。",
+          "clue": "fibers と fabric の性質を調べる",
+          "options": [
+            727,
+            718,
+            734,
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "id": 728,
+      "word": "landmark",
+      "pos": "名詞",
+      "meaning": "（歴史的な）建物、名所、画期的な出来事",
+      "variants": [
+        {
+          "id": "728-1",
+          "sentence": "The old clock tower is a famous _____ that helps visitors find the town center.",
+          "translation": "古い時計塔は来訪者が中心部を見つける目印となる有名な建物だ。",
+          "clue": "clock tower と目印になる建物",
+          "options": [
+            728,
+            703,
+            737,
+            711
+          ]
+        },
+        {
+          "id": "728-2",
+          "sentence": "The castle is protected as a historic _____ because of its cultural importance.",
+          "translation": "城は文化的重要性から歴史的建造物として保護されている。",
+          "clue": "historic と保護される城",
+          "options": [
+            728,
+            703,
+            737,
+            711
+          ]
+        },
+        {
+          "id": "728-3",
+          "sentence": "The discovery was a _____ in medical research, changing the field forever.",
+          "translation": "その発見は分野を永遠に変える医学研究の画期的出来事だった。",
+          "clue": "changing the field forever と大きな転機",
+          "options": [
+            728,
+            703,
+            737,
+            711
+          ]
+        },
+        {
+          "id": "728-4",
+          "sentence": "You can use the tall monument as a _____ when navigating the city.",
+          "translation": "市内で道を探すとき高い記念碑を目印にできる。",
+          "clue": "monument と位置を知る目印",
+          "options": [
+            728,
+            703,
+            737,
+            711
+          ]
+        },
+        {
+          "id": "728-5",
+          "sentence": "The agreement marked a _____ in relations between the two countries.",
+          "translation": "その合意は両国関係の画期的出来事となった。",
+          "clue": "agreement と関係の重要な転機",
+          "options": [
+            728,
+            703,
+            737,
+            711
+          ]
+        }
+      ]
+    },
+    {
+      "id": 729,
+      "word": "fleet",
+      "pos": "名詞",
+      "meaning": "（同一会社の）保有車両、保有機体（船舶）",
+      "variants": [
+        {
+          "id": "729-1",
+          "sentence": "The delivery company added twenty electric vans to its _____.",
+          "translation": "配送会社は保有車両に電動バン20台を追加した。",
+          "clue": "company と所有する車両の集まり",
+          "options": [
+            729,
+            716,
+            732,
+            721
+          ]
+        },
+        {
+          "id": "729-2",
+          "sentence": "The airline is replacing older aircraft in its _____ with more efficient planes.",
+          "translation": "航空会社は保有機の古い機体を効率的な飛行機に置き換えている。",
+          "clue": "airline と保有航空機",
+          "options": [
+            729,
+            716,
+            732,
+            721
+          ]
+        },
+        {
+          "id": "729-3",
+          "sentence": "A _____ of fishing boats left the harbor before sunrise.",
+          "translation": "漁船団が日の出前に港を出た。",
+          "clue": "fishing boats の集団",
+          "options": [
+            729,
+            716,
+            732,
+            721
+          ]
+        },
+        {
+          "id": "729-4",
+          "sentence": "The bus operator maintains its entire _____ at one central depot.",
+          "translation": "バス会社は全保有車両を1つの中央車庫で整備する。",
+          "clue": "bus operator と全車両の整備",
+          "options": [
+            729,
+            716,
+            732,
+            721
+          ]
+        },
+        {
+          "id": "729-5",
+          "sentence": "Managing a _____ of hundreds of trucks requires careful maintenance scheduling.",
+          "translation": "数百台のトラックを管理するには慎重な整備計画が要る。",
+          "clue": "hundreds of trucks と会社の車両群",
+          "options": [
+            729,
+            716,
+            732,
+            721
+          ]
+        }
+      ]
+    },
+    {
+      "id": 730,
+      "word": "overview",
+      "pos": "名詞",
+      "meaning": "概要、概観",
+      "variants": [
+        {
+          "id": "730-1",
+          "sentence": "The speaker began with a brief _____ before discussing the details.",
+          "translation": "講演者は詳しい話の前に短い概要から始めた。",
+          "clue": "before discussing details と全体の概要",
+          "options": [
+            730,
+            732,
+            716,
+            729
+          ]
+        },
+        {
+          "id": "730-2",
+          "sentence": "This one-page _____ summarizes the project's purpose, timeline, and cost.",
+          "translation": "この1ページの概要は目的、日程、費用を要約する。",
+          "clue": "one-page と要点の要約",
+          "options": [
+            730,
+            732,
+            716,
+            729
+          ]
+        },
+        {
+          "id": "730-3",
+          "sentence": "New employees receive an _____ of how the different departments work together.",
+          "translation": "新人は各部署の連携の全体像について説明を受ける。",
+          "clue": "how different departments work together と全体像",
+          "options": [
+            730,
+            732,
+            716,
+            729
+          ]
+        },
+        {
+          "id": "730-4",
+          "sentence": "The introductory chapter provides a general _____ of the subject.",
+          "translation": "導入章はその題材の全般的な概要を示す。",
+          "clue": "introductory chapter と最初の全体説明",
+          "options": [
+            730,
+            732,
+            716,
+            729
+          ]
+        },
+        {
+          "id": "730-5",
+          "sentence": "I need a quick _____ of the situation, not a detailed account of every event.",
+          "translation": "個々の出来事の詳細でなく状況の手短な概要が必要だ。",
+          "clue": "not a detailed account と要点だけの説明",
+          "options": [
+            730,
+            732,
+            716,
+            729
+          ]
+        }
+      ]
+    },
+    {
+      "id": 731,
+      "word": "slot",
+      "pos": "名詞",
+      "meaning": "時間枠、投入口",
+      "variants": [
+        {
+          "id": "731-1",
+          "sentence": "The dentist has one appointment _____ available at three o'clock.",
+          "translation": "歯科医の予約は3時に1枠空いている。",
+          "clue": "appointment と予約の時間枠",
+          "options": [
+            731,
+            723,
+            703,
+            729
+          ]
+        },
+        {
+          "id": "731-2",
+          "sentence": "Insert the coin into the narrow _____ below the screen.",
+          "translation": "画面下の細い投入口に硬貨を入れてください。",
+          "clue": "Insert the coin と投入口",
+          "options": [
+            731,
+            723,
+            703,
+            729
+          ]
+        },
+        {
+          "id": "731-3",
+          "sentence": "Each speaker is given a fifteen-minute _____ during the conference.",
+          "translation": "会議では各講演者に15分の時間枠が与えられる。",
+          "clue": "fifteen-minute と発表の時間枠",
+          "options": [
+            731,
+            723,
+            703,
+            729
+          ]
+        },
+        {
+          "id": "731-4",
+          "sentence": "Slide the card into the _____ marked with an arrow.",
+          "translation": "矢印の付いた挿入口へカードを差し込んでください。",
+          "clue": "Slide the card into とカードを入れる口",
+          "options": [
+            731,
+            723,
+            703,
+            729
+          ]
+        },
+        {
+          "id": "731-5",
+          "sentence": "The popular program moved to a later time _____ in the evening schedule.",
+          "translation": "人気番組は夜の番組表で遅い時間枠に移った。",
+          "clue": "time と番組の放送枠",
+          "options": [
+            731,
+            723,
+            703,
+            729
+          ]
+        }
+      ]
+    },
+    {
+      "id": 732,
+      "word": "leak",
+      "pos": "名詞",
+      "meaning": "漏れ（穴）",
+      "variants": [
+        {
+          "id": "732-1",
+          "sentence": "A _____ in the pipe was allowing water to drip onto the floor.",
+          "translation": "管の漏れから水が床へ滴っていた。",
+          "clue": "water to drip と配管からの漏れ",
+          "options": [
+            732,
+            737,
+            716,
+            730
+          ]
+        },
+        {
+          "id": "732-2",
+          "sentence": "The mechanic found an oil _____ beneath the engine.",
+          "translation": "整備士はエンジンの下で油漏れを見つけた。",
+          "clue": "oil beneath the engine と油の漏出",
+          "options": [
+            732,
+            737,
+            716,
+            730
+          ]
+        },
+        {
+          "id": "732-3",
+          "sentence": "The roof has a _____ that lets rainwater into the attic.",
+          "translation": "屋根に雨水が屋根裏へ入る漏れ箇所がある。",
+          "clue": "rainwater into the attic と屋根の水漏れ",
+          "options": [
+            732,
+            737,
+            716,
+            730
+          ]
+        },
+        {
+          "id": "732-4",
+          "sentence": "An information _____ revealed the secret plan before the official announcement.",
+          "translation": "情報漏れで公式発表前に秘密の計画が明らかになった。",
+          "clue": "secret plan before announcement と情報の流出",
+          "options": [
+            732,
+            737,
+            716,
+            730
+          ]
+        },
+        {
+          "id": "732-5",
+          "sentence": "The gas supply was shut off after workers detected a _____.",
+          "translation": "作業員が漏れを見つけガス供給が止められた。",
+          "clue": "gas supply was shut off と漏出への対応",
+          "options": [
+            732,
+            737,
+            716,
+            730
+          ]
+        }
+      ]
+    },
+    {
+      "id": 733,
+      "word": "projection",
+      "pos": "名詞",
+      "meaning": "予測、映写",
+      "variants": [
+        {
+          "id": "733-1",
+          "sentence": "The sales _____ estimates how many units we expect to sell next year.",
+          "translation": "販売予測は来年の見込み販売台数を推計する。",
+          "clue": "expect to sell next year と将来の予測",
+          "options": [
+            733,
+            710,
+            740,
+            738
+          ]
+        },
+        {
+          "id": "733-2",
+          "sentence": "The budget is based on a _____ of future demand rather than current orders.",
+          "translation": "予算は現在の注文でなく将来需要の予測に基づく。",
+          "clue": "future demand rather than current orders と将来推計",
+          "options": [
+            733,
+            710,
+            740,
+            738
+          ]
+        },
+        {
+          "id": "733-3",
+          "sentence": "The film's _____ onto the large screen began when the lights went down.",
+          "translation": "照明が暗くなると大画面への映画の映写が始まった。",
+          "clue": "film onto the large screen と映写",
+          "options": [
+            733,
+            710,
+            740,
+            738
+          ]
+        },
+        {
+          "id": "733-4",
+          "sentence": "Her population _____ suggests that the city will double in size by 2050.",
+          "translation": "彼女の人口予測では2050年までに都市の規模が倍になる。",
+          "clue": "by 2050 と将来人口の推計",
+          "options": [
+            733,
+            710,
+            740,
+            738
+          ]
+        },
+        {
+          "id": "733-5",
+          "sentence": "The financial _____ was revised after analysts lowered their growth estimate.",
+          "translation": "分析担当者が成長見込みを下げた後、財務予測が改訂された。",
+          "clue": "growth estimate と将来数値の見通し",
+          "options": [
+            733,
+            710,
+            740,
+            738
+          ]
+        }
+      ]
+    },
+    {
+      "id": 734,
+      "word": "confidential",
+      "pos": "形容詞",
+      "meaning": "機密の、秘密の",
+      "variants": [
+        {
+          "id": "734-1",
+          "sentence": "These records are _____ and may be viewed only by authorized staff.",
+          "translation": "これらの記録は機密で許可された職員しか見られない。",
+          "clue": "only authorized staff と閲覧制限",
+          "options": [
+            734,
+            750,
+            741,
+            724
+          ]
+        },
+        {
+          "id": "734-2",
+          "sentence": "Please keep the details _____ until the official announcement.",
+          "translation": "公式発表までは詳細を秘密にしてください。",
+          "clue": "until the official announcement と公開前の秘密",
+          "options": [
+            734,
+            750,
+            741,
+            724
+          ]
+        },
+        {
+          "id": "734-3",
+          "sentence": "The envelope is marked _____ because it contains private employee information.",
+          "translation": "個人の従業員情報を含むため封筒には機密と記されている。",
+          "clue": "private employee information と秘密情報",
+          "options": [
+            734,
+            750,
+            741,
+            724
+          ]
+        },
+        {
+          "id": "734-4",
+          "sentence": "Lawyers must protect _____ communications with their clients.",
+          "translation": "弁護士は依頼者との機密のやり取りを守らなければならない。",
+          "clue": "protect communications with clients と秘密の保護",
+          "options": [
+            734,
+            750,
+            741,
+            724
+          ]
+        },
+        {
+          "id": "734-5",
+          "sentence": "Do not discuss this _____ proposal outside the meeting room.",
+          "translation": "この機密の提案を会議室の外で話さないでください。",
+          "clue": "Do not discuss outside と口外の禁止",
+          "options": [
+            734,
+            750,
+            741,
+            724
+          ]
+        }
+      ]
+    },
+    {
+      "id": 735,
+      "word": "lodging",
+      "pos": "名詞",
+      "meaning": "宿泊（場所）",
+      "variants": [
+        {
+          "id": "735-1",
+          "sentence": "The company covers travel and _____ for employees attending the distant conference.",
+          "translation": "会社は遠方の会議に出る従業員の旅費と宿泊費を負担する。",
+          "clue": "travel と出張時の宿泊",
+          "options": [
+            735,
+            738,
+            706,
+            733
+          ]
+        },
+        {
+          "id": "735-2",
+          "sentence": "We need to arrange _____ for two nights near the training center.",
+          "translation": "研修所近くで2泊分の宿を手配する必要がある。",
+          "clue": "for two nights と泊まる場所",
+          "options": [
+            735,
+            738,
+            706,
+            733
+          ]
+        },
+        {
+          "id": "735-3",
+          "sentence": "The guide lists affordable _____, including hostels and guesthouses.",
+          "translation": "案内にはホステルやゲストハウスなど安価な宿が載っている。",
+          "clue": "hostels and guesthouses が宿泊場所",
+          "options": [
+            735,
+            738,
+            706,
+            733
+          ]
+        },
+        {
+          "id": "735-4",
+          "sentence": "Finding _____ during the festival is difficult because every hotel is full.",
+          "translation": "全ホテルが満室で祭典中は宿探しが難しい。",
+          "clue": "every hotel is full と泊まる場所の不足",
+          "options": [
+            735,
+            738,
+            706,
+            733
+          ]
+        },
+        {
+          "id": "735-5",
+          "sentence": "The grant includes a daily allowance for meals and _____.",
+          "translation": "助成金には食事と宿泊のための1日ごとの手当が含まれる。",
+          "clue": "meals and と滞在中の宿泊費",
+          "options": [
+            735,
+            738,
+            706,
+            733
+          ]
+        }
+      ]
+    },
+    {
+      "id": 736,
+      "word": "misplace",
+      "pos": "動詞",
+      "meaning": "置き忘れる、置き間違える",
+      "variants": [
+        {
+          "id": "736-1",
+          "sentence": "I often _____ my keys by leaving them somewhere I cannot remember.",
+          "translation": "どこに置いたか忘れて私はよく鍵を置き忘れる。",
+          "clue": "somewhere I cannot remember と置き場所を忘れる",
+          "options": [
+            736,
+            715,
+            747,
+            709
+          ]
+        },
+        {
+          "id": "736-2",
+          "sentence": "Keep the tickets in one folder so you do not _____ them before departure.",
+          "translation": "出発前に置き忘れないようチケットを1つのフォルダーに保管してください。",
+          "clue": "Keep in one folder と紛失の防止",
+          "options": [
+            736,
+            715,
+            747,
+            709
+          ]
+        },
+        {
+          "id": "736-3",
+          "sentence": "It is easy to _____ a small receipt among all these papers.",
+          "translation": "大量の書類に交じると小さな領収書を置き忘れやすい。",
+          "clue": "among all these papers と書類に紛れる",
+          "options": [
+            736,
+            715,
+            747,
+            709
+          ]
+        },
+        {
+          "id": "736-4",
+          "sentence": "If you _____ your badge, check the desk where you last used it.",
+          "translation": "バッジを置き忘れたら最後に使った机を確認してください。",
+          "clue": "check the desk と置き場所を探す",
+          "options": [
+            736,
+            715,
+            747,
+            709
+          ]
+        },
+        {
+          "id": "736-5",
+          "sentence": "Please do not _____ the original contract; we must know exactly where it is stored.",
+          "translation": "保管場所を正確に把握する必要があるので契約書原本を置き間違えないでください。",
+          "clue": "know exactly where it is stored と保管場所",
+          "options": [
+            736,
+            715,
+            747,
+            709
+          ]
+        }
+      ]
+    },
+    {
+      "id": 737,
+      "word": "voucher",
+      "pos": "名詞",
+      "meaning": "引換券、クーポン券",
+      "variants": [
+        {
+          "id": "737-1",
+          "sentence": "Present this _____ at the counter to receive a free lunch.",
+          "translation": "無料の昼食を受け取るにはこの引換券を窓口に出してください。",
+          "clue": "Present at the counter と食事の引換券",
+          "options": [
+            737,
+            710,
+            729,
+            745
+          ]
+        },
+        {
+          "id": "737-2",
+          "sentence": "The shop gave me a discount _____ worth ten dollars off my next purchase.",
+          "translation": "店は次の購入で10ドル引きになる割引券をくれた。",
+          "clue": "ten dollars off と割引券",
+          "options": [
+            737,
+            710,
+            729,
+            745
+          ]
+        },
+        {
+          "id": "737-3",
+          "sentence": "Your hotel booking includes a breakfast _____ that you can exchange for a meal.",
+          "translation": "ホテル予約には食事に交換できる朝食券が付く。",
+          "clue": "exchange for a meal と引換券",
+          "options": [
+            737,
+            710,
+            729,
+            745
+          ]
+        },
+        {
+          "id": "737-4",
+          "sentence": "The gift _____ can be redeemed at any branch of the store.",
+          "translation": "その商品券は店のどの支店でも使える。",
+          "clue": "redeemed at any branch と利用できる券",
+          "options": [
+            737,
+            710,
+            729,
+            745
+          ]
+        },
+        {
+          "id": "737-5",
+          "sentence": "Keep the printed _____ as proof that you have prepaid for the activity.",
+          "translation": "体験料金を支払済みである証拠として印刷した引換券を保管してください。",
+          "clue": "prepaid for the activity と利用を受ける証明券",
+          "options": [
+            737,
+            710,
+            729,
+            745
+          ]
+        }
+      ]
+    },
+    {
+      "id": 738,
+      "word": "compliance",
+      "pos": "名詞",
+      "meaning": "（法令）順守",
+      "variants": [
+        {
+          "id": "738-1",
+          "sentence": "The auditor checked the factory's _____ with environmental regulations.",
+          "translation": "監査人は工場が環境規則を守っているか確認した。",
+          "clue": "with environmental regulations と規則を守ること",
+          "options": [
+            738,
+            735,
+            716,
+            708
+          ]
+        },
+        {
+          "id": "738-2",
+          "sentence": "All procedures must be carried out in _____ with the law.",
+          "translation": "すべての手続きは法律を順守して行わなければならない。",
+          "clue": "in と with the law の間で順守を表す",
+          "options": [
+            738,
+            735,
+            716,
+            708
+          ]
+        },
+        {
+          "id": "738-3",
+          "sentence": "Staff receive annual training to ensure _____ with safety requirements.",
+          "translation": "安全要件の順守を確実にするため職員は毎年研修を受ける。",
+          "clue": "ensure と安全要件を守る目的",
+          "options": [
+            738,
+            735,
+            716,
+            708
+          ]
+        },
+        {
+          "id": "738-4",
+          "sentence": "The report documents our _____ with the terms of the agreement.",
+          "translation": "報告書は私たちが契約条件を守っていることを記録する。",
+          "clue": "with the terms of the agreement と契約の順守",
+          "options": [
+            738,
+            735,
+            716,
+            708
+          ]
+        },
+        {
+          "id": "738-5",
+          "sentence": "Failure to maintain _____ could result in the company losing its operating license.",
+          "translation": "順守を維持できなければ会社は営業許可を失う可能性がある。",
+          "clue": "operating license と規則を守る義務",
+          "options": [
+            738,
+            735,
+            716,
+            708
+          ]
+        }
+      ]
+    },
+    {
+      "id": 739,
+      "word": "designate",
+      "pos": "動詞",
+      "meaning": "指定する、指名する",
+      "variants": [
+        {
+          "id": "739-1",
+          "sentence": "The committee will _____ one member to act as its official representative.",
+          "translation": "委員会は公式代表を務める委員を1人指名する。",
+          "clue": "one member to act as representative と役割の指名",
+          "options": [
+            739,
+            722,
+            736,
+            715
+          ]
+        },
+        {
+          "id": "739-2",
+          "sentence": "We should _____ a quiet area for employees who need to concentrate.",
+          "translation": "集中が必要な従業員向けに静かな場所を指定すべきだ。",
+          "clue": "an area for employees と用途を決める",
+          "options": [
+            739,
+            722,
+            736,
+            715
+          ]
+        },
+        {
+          "id": "739-3",
+          "sentence": "Please _____ a contact person who will receive all project updates.",
+          "translation": "計画の更新情報を受け取る連絡担当者を指定してください。",
+          "clue": "a contact person と担当者の指名",
+          "options": [
+            739,
+            722,
+            736,
+            715
+          ]
+        },
+        {
+          "id": "739-4",
+          "sentence": "The city plans to _____ the old building as a protected historic site.",
+          "translation": "市は古い建物を保護対象の史跡に指定する計画だ。",
+          "clue": "as a protected historic site と位置付けの指定",
+          "options": [
+            739,
+            722,
+            736,
+            715
+          ]
+        },
+        {
+          "id": "739-5",
+          "sentence": "Signs will _____ which spaces are reserved for delivery vehicles.",
+          "translation": "標識で配送車用に確保された区画を指定する。",
+          "clue": "which spaces are reserved と場所の指定",
+          "options": [
+            739,
+            722,
+            736,
+            715
+          ]
+        }
+      ]
+    },
+    {
+      "id": 740,
+      "word": "freight",
+      "pos": "名詞",
+      "meaning": "貨物（運送）",
+      "variants": [
+        {
+          "id": "740-1",
+          "sentence": "The ship carries _____ such as machinery and raw materials rather than passengers.",
+          "translation": "その船は旅客でなく機械や原材料などの貨物を運ぶ。",
+          "clue": "rather than passengers と運ぶ物資",
+          "options": [
+            740,
+            706,
+            716,
+            704
+          ]
+        },
+        {
+          "id": "740-2",
+          "sentence": "Use the _____ elevator to move these heavy boxes to the warehouse floor.",
+          "translation": "重い箱を倉庫の階へ動かすには貨物用エレベーターを使ってください。",
+          "clue": "heavy boxes と物を運ぶ昇降機",
+          "options": [
+            740,
+            706,
+            716,
+            704
+          ]
+        },
+        {
+          "id": "740-3",
+          "sentence": "The railway company increased its _____ services to transport more goods.",
+          "translation": "鉄道会社はより多くの物品を運ぶため貨物便を増やした。",
+          "clue": "transport more goods と貨物輸送",
+          "options": [
+            740,
+            706,
+            716,
+            704
+          ]
+        },
+        {
+          "id": "740-4",
+          "sentence": "Air _____ is expensive but can deliver urgent shipments quickly.",
+          "translation": "航空貨物は高額だが急ぎの荷物を素早く届けられる。",
+          "clue": "Air と shipments の輸送方法",
+          "options": [
+            740,
+            706,
+            716,
+            704
+          ]
+        },
+        {
+          "id": "740-5",
+          "sentence": "The port handles thousands of tons of _____ every day.",
+          "translation": "港は毎日何千トンもの貨物を扱う。",
+          "clue": "tons と港で扱う物資",
+          "options": [
+            740,
+            706,
+            716,
+            704
+          ]
+        }
+      ]
+    },
+    {
+      "id": 741,
+      "word": "scenic",
+      "pos": "形容詞",
+      "meaning": "景色の良い",
+      "variants": [
+        {
+          "id": "741-1",
+          "sentence": "We took the _____ route along the coast to enjoy the ocean views.",
+          "translation": "海の眺めを楽しむため海岸沿いの景色のよい道を通った。",
+          "clue": "enjoy the ocean views と眺めの美しさ",
+          "options": [
+            741,
+            734,
+            720,
+            718
+          ]
+        },
+        {
+          "id": "741-2",
+          "sentence": "The hotel stands in a _____ valley surrounded by mountains and waterfalls.",
+          "translation": "ホテルは山と滝に囲まれた景色のよい谷にある。",
+          "clue": "mountains and waterfalls と美しい景観",
+          "options": [
+            741,
+            734,
+            720,
+            718
+          ]
+        },
+        {
+          "id": "741-3",
+          "sentence": "The train journey is especially _____, with views of lakes and snow-covered peaks.",
+          "translation": "湖と雪山が見え、その鉄道の旅は特に景色がよい。",
+          "clue": "views of lakes and snow-covered peaks と車窓の景色",
+          "options": [
+            741,
+            734,
+            720,
+            718
+          ]
+        },
+        {
+          "id": "741-4",
+          "sentence": "Hikers stopped at a _____ lookout to photograph the landscape.",
+          "translation": "登山者は景色のよい展望台で風景を撮るため足を止めた。",
+          "clue": "lookout と photograph the landscape",
+          "options": [
+            741,
+            734,
+            720,
+            718
+          ]
+        },
+        {
+          "id": "741-5",
+          "sentence": "The brochure highlights the island's _____ beauty rather than its shopping facilities.",
+          "translation": "パンフレットは商業施設でなく島の景観の美しさを強調する。",
+          "clue": "beauty と自然の景観",
+          "options": [
+            741,
+            734,
+            720,
+            718
+          ]
+        }
+      ]
+    },
+    {
+      "id": 742,
+      "word": "specification",
+      "pos": "名詞",
+      "meaning": "仕様（書）、スペック",
+      "variants": [
+        {
+          "id": "742-1",
+          "sentence": "The design must meet the _____ requiring the door to be at least ninety centimeters wide.",
+          "translation": "設計は扉幅90センチ以上という仕様を満たす必要がある。",
+          "clue": "requiring at least ninety centimeters と具体的な設計要件",
+          "options": [
+            742,
+            702,
+            716,
+            710
+          ]
+        },
+        {
+          "id": "742-2",
+          "sentence": "This technical _____ defines the exact materials and dimensions of the product.",
+          "translation": "この技術仕様書は製品の正確な素材と寸法を定める。",
+          "clue": "exact materials and dimensions と仕様の内容",
+          "options": [
+            742,
+            702,
+            716,
+            710
+          ]
+        },
+        {
+          "id": "742-3",
+          "sentence": "The buyer sent a detailed _____ so the factory could manufacture the parts correctly.",
+          "translation": "工場が部品を正しく作れるよう購入者は詳細な仕様書を送った。",
+          "clue": "manufacture correctly と製造要件を示す文書",
+          "options": [
+            742,
+            702,
+            716,
+            710
+          ]
+        },
+        {
+          "id": "742-4",
+          "sentence": "A change to the battery _____ increased the device's required operating time.",
+          "translation": "電池の仕様変更で機器に要求される稼働時間が延びた。",
+          "clue": "required operating time と技術的要件",
+          "options": [
+            742,
+            702,
+            716,
+            710
+          ]
+        },
+        {
+          "id": "742-5",
+          "sentence": "Engineers checked the finished unit against the agreed _____.",
+          "translation": "技術者は完成機を合意済みの仕様と照合した。",
+          "clue": "finished unit against agreed と要件への適合確認",
+          "options": [
+            742,
+            702,
+            716,
+            710
+          ]
+        }
+      ]
+    },
+    {
+      "id": 743,
+      "word": "insight",
+      "pos": "名詞",
+      "meaning": "洞察（力）、見識",
+      "variants": [
+        {
+          "id": "743-1",
+          "sentence": "Interviews with customers gave us valuable _____ into why they canceled their orders.",
+          "translation": "顧客への聞き取りで注文を取り消した理由への貴重な洞察が得られた。",
+          "clue": "why they canceled と理由への理解",
+          "options": [
+            743,
+            738,
+            733,
+            725
+          ]
+        },
+        {
+          "id": "743-2",
+          "sentence": "Her experience provides _____ into the difficulties faced by new managers.",
+          "translation": "彼女の経験は新任管理者が直面する困難への見識を与える。",
+          "clue": "experience と問題への深い理解",
+          "options": [
+            743,
+            738,
+            733,
+            725
+          ]
+        },
+        {
+          "id": "743-3",
+          "sentence": "The study offers a fresh _____ into how people learn unfamiliar words.",
+          "translation": "研究は人が未知の単語を学ぶ仕組みに新たな洞察を与える。",
+          "clue": "how people learn と仕組みへの理解",
+          "options": [
+            743,
+            738,
+            733,
+            725
+          ]
+        },
+        {
+          "id": "743-4",
+          "sentence": "His comment showed remarkable _____ into the motives behind the decision.",
+          "translation": "彼の発言は決定の背後の動機への優れた洞察を示した。",
+          "clue": "motives behind the decision と表面に出ない理由",
+          "options": [
+            743,
+            738,
+            733,
+            725
+          ]
+        },
+        {
+          "id": "743-5",
+          "sentence": "Observing the process firsthand gave the visitors _____ they could not gain from a brochure.",
+          "translation": "工程を直接見て来訪者はパンフレットでは得られない見識を得た。",
+          "clue": "Observing firsthand と体験から得る理解",
+          "options": [
+            743,
+            738,
+            733,
+            725
+          ]
+        }
+      ]
+    },
+    {
+      "id": 744,
+      "word": "bulk",
+      "pos": "名詞・形容詞",
+      "meaning": "大量・巨大なもの／大量の・大口の",
+      "variants": [
+        {
+          "id": "744-1",
+          "sentence": "Buying rice in _____ costs less per kilogram than purchasing small packets.",
+          "translation": "米は小袋で買うより大量購入した方が1キログラム当たり安い。",
+          "clue": "than small packets とまとめ買い",
+          "options": [
+            744,
+            703,
+            716,
+            742
+          ]
+        },
+        {
+          "id": "744-2",
+          "sentence": "The supplier offers _____ discounts for orders of more than a thousand units.",
+          "translation": "供給業者は千個超の注文に大口割引を提供する。",
+          "clue": "more than a thousand units と大量注文",
+          "options": [
+            744,
+            703,
+            716,
+            742
+          ]
+        },
+        {
+          "id": "744-3",
+          "sentence": "We order office paper in _____ to avoid placing small orders every week.",
+          "translation": "毎週少量注文せずに済むよう事務用紙をまとめて買う。",
+          "clue": "avoid small orders と大量購入",
+          "options": [
+            744,
+            703,
+            716,
+            742
+          ]
+        },
+        {
+          "id": "744-4",
+          "sentence": "The _____ of the oversized sofa made it difficult to carry through the doorway.",
+          "translation": "特大ソファの大きさのため戸口を通すのが難しかった。",
+          "clue": "oversized sofa とかさの大きさ",
+          "options": [
+            744,
+            703,
+            716,
+            742
+          ]
+        },
+        {
+          "id": "744-5",
+          "sentence": "These bags are sold in _____ rather than individually.",
+          "translation": "これらの袋は個別でなくまとめ売りされている。",
+          "clue": "rather than individually と大量での販売",
+          "options": [
+            744,
+            703,
+            716,
+            742
+          ]
+        }
+      ]
+    },
+    {
+      "id": 745,
+      "word": "medication",
+      "pos": "名詞",
+      "meaning": "薬剤",
+      "variants": [
+        {
+          "id": "745-1",
+          "sentence": "The pharmacist explained how to store the _____ safely.",
+          "translation": "薬剤師は薬の安全な保管方法を説明した。",
+          "clue": "pharmacist と保管する薬",
+          "options": [
+            745,
+            740,
+            706,
+            737
+          ]
+        },
+        {
+          "id": "745-2",
+          "sentence": "Patients should tell the doctor about any _____ they are already taking.",
+          "translation": "患者は既に服用している薬があれば医師へ伝えるべきだ。",
+          "clue": "already taking と服用する薬",
+          "options": [
+            745,
+            740,
+            706,
+            737
+          ]
+        },
+        {
+          "id": "745-3",
+          "sentence": "The label on the _____ states its name and prescribed dose.",
+          "translation": "薬のラベルには名称と処方量が記載されている。",
+          "clue": "prescribed dose と薬の表示",
+          "options": [
+            745,
+            740,
+            706,
+            737
+          ]
+        },
+        {
+          "id": "745-4",
+          "sentence": "She packed her prescribed _____ in its original container for the trip.",
+          "translation": "旅行に向け彼女は処方薬を元の容器に入れて荷造りした。",
+          "clue": "prescribed と容器入りの薬",
+          "options": [
+            745,
+            740,
+            706,
+            737
+          ]
+        },
+        {
+          "id": "745-5",
+          "sentence": "The clinic keeps a record of each patient's _____ to avoid duplicate prescriptions.",
+          "translation": "重複処方を防ぐため診療所は各患者の薬を記録する。",
+          "clue": "duplicate prescriptions と処方される薬",
+          "options": [
+            745,
+            740,
+            706,
+            737
+          ]
+        }
+      ]
+    },
+    {
+      "id": 746,
+      "word": "compartment",
+      "pos": "名詞",
+      "meaning": "仕切った部分",
+      "variants": [
+        {
+          "id": "746-1",
+          "sentence": "Open the battery _____ on the back of the remote control.",
+          "translation": "リモコン背面の電池を入れる部分を開けてください。",
+          "clue": "battery と電池を収める区画",
+          "options": [
+            746,
+            723,
+            703,
+            738
+          ]
+        },
+        {
+          "id": "746-2",
+          "sentence": "The suitcase has a separate _____ for shoes, keeping them away from clothes.",
+          "translation": "スーツケースには服と分けられる靴用の区画がある。",
+          "clue": "separate for shoes と仕切った収納",
+          "options": [
+            746,
+            723,
+            703,
+            738
+          ]
+        },
+        {
+          "id": "746-3",
+          "sentence": "Please place your bag in the overhead _____ above your seat.",
+          "translation": "かばんは座席上の収納区画に入れてください。",
+          "clue": "overhead above your seat と収納部分",
+          "options": [
+            746,
+            723,
+            703,
+            738
+          ]
+        },
+        {
+          "id": "746-4",
+          "sentence": "A small hidden _____ inside the desk was used to store important papers.",
+          "translation": "机内部の小さな隠し区画に重要書類を保管していた。",
+          "clue": "hidden inside the desk と仕切られた場所",
+          "options": [
+            746,
+            723,
+            703,
+            738
+          ]
+        },
+        {
+          "id": "746-5",
+          "sentence": "The lunch box has a _____ for each dish so the food does not mix.",
+          "translation": "弁当箱には料理ごとの仕切りがあり食べ物が混ざらない。",
+          "clue": "for each dish と分かれた部分",
+          "options": [
+            746,
+            723,
+            703,
+            738
+          ]
+        }
+      ]
+    },
+    {
+      "id": 747,
+      "word": "facilitate",
+      "pos": "動詞",
+      "meaning": "促進する、容易にする、進行する",
+      "variants": [
+        {
+          "id": "747-1",
+          "sentence": "The new software will _____ communication by allowing teams to share files instantly.",
+          "translation": "新ソフトは即座のファイル共有で意思疎通を容易にする。",
+          "clue": "allowing teams to share instantly とやりやすくする",
+          "options": [
+            747,
+            736,
+            715,
+            717
+          ]
+        },
+        {
+          "id": "747-2",
+          "sentence": "A trained moderator will _____ the discussion and help everyone contribute.",
+          "translation": "訓練された司会者が議論の進行を助け全員の参加を促す。",
+          "clue": "help everyone contribute と議論を円滑にする",
+          "options": [
+            747,
+            736,
+            715,
+            717
+          ]
+        },
+        {
+          "id": "747-3",
+          "sentence": "Clear signs _____ movement through the building by showing visitors where to go.",
+          "translation": "明瞭な標識は行き先を示し建物内の移動を容易にする。",
+          "clue": "showing where to go と移動の支援",
+          "options": [
+            747,
+            736,
+            715,
+            717
+          ]
+        },
+        {
+          "id": "747-4",
+          "sentence": "The arrangement is designed to _____ cooperation between the two departments.",
+          "translation": "その仕組みは2部署の協力を促進するためのものだ。",
+          "clue": "cooperation と共同作業を進めやすくする",
+          "options": [
+            747,
+            736,
+            715,
+            717
+          ]
+        },
+        {
+          "id": "747-5",
+          "sentence": "Providing examples can _____ understanding of a complicated rule.",
+          "translation": "例を示すと複雑な規則の理解が容易になる。",
+          "clue": "Providing examples と理解を助ける",
+          "options": [
+            747,
+            736,
+            715,
+            717
+          ]
+        }
+      ]
+    },
+    {
+      "id": 748,
+      "word": "nationwide",
+      "pos": "形容詞・副詞",
+      "meaning": "全国的な／全国的に",
+      "variants": [
+        {
+          "id": "748-1",
+          "sentence": "The retailer offers _____ delivery, reaching every prefecture in the country.",
+          "translation": "小売店は国内の全都道府県に届く全国配送を行う。",
+          "clue": "every prefecture in the country と全国",
+          "options": [
+            748,
+            718,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "748-2",
+          "sentence": "The campaign will run _____ rather than in just one city.",
+          "translation": "キャンペーンは1都市だけでなく全国で実施される。",
+          "clue": "rather than in just one city と全国規模",
+          "options": [
+            748,
+            718,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "748-3",
+          "sentence": "A _____ survey collected responses from all regions of the country.",
+          "translation": "全国調査は国内の全地域から回答を集めた。",
+          "clue": "all regions of the country と全国対象",
+          "options": [
+            748,
+            718,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "748-4",
+          "sentence": "The company has a _____ network of branches from the northern islands to the southern coast.",
+          "translation": "会社は北の島々から南の海岸まで全国の支店網を持つ。",
+          "clue": "from northern islands to southern coast と国内全域",
+          "options": [
+            748,
+            718,
+            720,
+            734
+          ]
+        },
+        {
+          "id": "748-5",
+          "sentence": "The product will be available _____ after a successful trial in two towns.",
+          "translation": "2つの町での試験成功後、その製品は全国で販売される。",
+          "clue": "after a trial in two towns と全国展開",
+          "options": [
+            748,
+            718,
+            720,
+            734
+          ]
+        }
+      ]
+    },
+    {
+      "id": 749,
+      "word": "shareholder",
+      "pos": "名詞",
+      "meaning": "株主",
+      "variants": [
+        {
+          "id": "749-1",
+          "sentence": "As a _____, she owns part of the company through the stock she purchased.",
+          "translation": "株主として彼女は買った株を通じ会社の一部を所有する。",
+          "clue": "owns part through stock と株式の保有者",
+          "options": [
+            749,
+            703,
+            712,
+            723
+          ]
+        },
+        {
+          "id": "749-2",
+          "sentence": "Each _____ may vote at the annual meeting according to the shares they hold.",
+          "translation": "各株主は保有株式に応じて年次総会で投票できる。",
+          "clue": "shares they hold と株主の投票",
+          "options": [
+            749,
+            703,
+            712,
+            723
+          ]
+        },
+        {
+          "id": "749-3",
+          "sentence": "The report explains how the merger will affect every _____ by changing the value of the stock they own.",
+          "translation": "報告書は合併が保有株の価値を変えることで各株主にどう影響するか説明する。",
+          "clue": "the stock they own と株式を保有する人",
+          "options": [
+            749,
+            703,
+            712,
+            723
+          ]
+        },
+        {
+          "id": "749-4",
+          "sentence": "A major _____ asked the board to explain the decline in profits.",
+          "translation": "大株主は取締役会に利益減少の説明を求めた。",
+          "clue": "board と利益について質問する出資者",
+          "options": [
+            749,
+            703,
+            712,
+            723
+          ]
+        },
+        {
+          "id": "749-5",
+          "sentence": "He became a _____ when he bought a hundred shares in the company.",
+          "translation": "会社の株を100株買ったとき彼は株主になった。",
+          "clue": "bought a hundred shares と株式の所有",
+          "options": [
+            749,
+            703,
+            712,
+            723
+          ]
+        }
+      ]
+    },
+    {
+      "id": 750,
+      "word": "informative",
+      "pos": "形容詞",
+      "meaning": "有益な、情報満載の",
+      "variants": [
+        {
+          "id": "750-1",
+          "sentence": "The presentation was highly _____, giving clear facts that answered all our questions.",
+          "translation": "発表は明確な事実で全質問に答え、とても情報豊富で有益だった。",
+          "clue": "clear facts that answered questions と役立つ情報",
+          "options": [
+            750,
+            734,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "750-2",
+          "sentence": "We found the museum labels _____ because they explained the history behind each object.",
+          "translation": "各展示物の歴史を説明していて博物館の解説札は有益だった。",
+          "clue": "explained the history と知識を得られる説明",
+          "options": [
+            750,
+            734,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "750-3",
+          "sentence": "The guide gave an _____ tour full of useful details about the city.",
+          "translation": "案内人は街の役立つ詳細を盛り込んだ情報豊富なツアーをした。",
+          "clue": "full of useful details と情報の豊富さ",
+          "options": [
+            750,
+            734,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "750-4",
+          "sentence": "Her article is _____ rather than promotional; it teaches readers how the process works.",
+          "translation": "記事は宣伝でなく有益な情報を提供し工程の仕組みを教える。",
+          "clue": "teaches how the process works と知識を与える",
+          "options": [
+            750,
+            734,
+            720,
+            741
+          ]
+        },
+        {
+          "id": "750-5",
+          "sentence": "The orientation session was _____ and helped new staff understand the company's procedures.",
+          "translation": "説明会は有益で新人が会社の手順を理解するのに役立った。",
+          "clue": "helped staff understand procedures と役立つ説明",
+          "options": [
+            750,
+            734,
+            720,
+            741
+          ]
+        }
+      ]
+    }
+  ]
+}
